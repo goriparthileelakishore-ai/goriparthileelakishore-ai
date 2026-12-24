@@ -14,6 +14,7 @@ I've spent 7+ years making software trustworthy: test automation frameworks and 
 `Java` `TypeScript` `Python` `C#` `SQL` · `Selenium` `Playwright` `Reqnroll` `Cucumber` `NUnit` `TestNG` `RestSharp` · `GitHub Actions` `CircleCI` `Datadog` · `OpenAI` `Anthropic` `RAG`
 
 **Featured**
+- [`llm-eval-harness`](https://github.com/goriparthileelakishore-ai/llm-eval-harness) — test AI agents like software: golden sets, prompt-injection & PII red-teaming, retrieval metrics, LLM-as-judge and a CI quality gate · [live report](https://goriparthileelakishore-ai.github.io/llm-eval-harness/)
 - [`qa-automation-csharp`](https://github.com/goriparthileelakishore-ai/qa-automation-csharp) — Selenium + Reqnroll (BDD) + NUnit + RestSharp framework in .NET 8 with GitHub Actions CI
 
 **Find me**
